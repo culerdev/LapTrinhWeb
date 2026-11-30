@@ -92,7 +92,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         }
 
         // Chuyển hướng để F5 không gửi lại lệnh xóa, rồi dừng chương trình
-        header("Location: index.php");
+        header("Location:  san_pham.php");
         exit;
     }
 
@@ -152,7 +152,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                 $_SESSION['flash'] = ["type" => "success", "text" => "Đã thêm sản phẩm \"$name\"."];
 
                 // Chuyển hướng để tránh thêm trùng khi F5
-                header("Location: index.php");
+                header("Location:  san_pham.php");
                 exit;
             }
         }
